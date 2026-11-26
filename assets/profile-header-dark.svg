@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Dzikrul Kahfi — Software Developer</title>
+  <desc id="desc">Software developer building web apps, desktop tools, utilities, and Minecraft mods. Based in Sidoarjo, Indonesia.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect x="0.5" y="0.5" width="1199" height="239" rx="8" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="240" fill="#0d1117" />
+    <rect x="768" y="0" width="432" height="240" fill="#161b22" />
+    <line x1="768" y1="0" x2="768" y2="240" stroke="#30363d" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="239" rx="8" fill="none" stroke="#30363d" stroke-width="1" />
+
+  <!-- Left column: identity & positioning -->
+  <text x="48" y="54" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="13" letter-spacing="1.2">
+    <tspan fill="#f0f6fc" font-weight="700">KV</tspan><tspan fill="#8b949e"> / DZ00</tspan><tspan dx="10" fill="#30363d">|</tspan><tspan dx="10" fill="#8b949e">SIDOARJO, ID (UTC+7)</tspan>
+  </text>
+
+  <text x="48" y="114" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-0.8">Muhammad Dzikrul Kahfi</text>
+
+  <text x="48" y="150" fill="#9da7b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400">Software developer building web apps, Windows tools, utilities, and Minecraft mods.</text>
+
+  <line x1="48" y1="176" x2="720" y2="176" stroke="#21262d" stroke-width="1" />
+
+  <circle cx="53" cy="203" r="3.5" fill="#58a6ff" />
+  <text x="68" y="208" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">
+    <tspan fill="#f0f6fc" font-weight="500">Open to internships &amp; junior roles</tspan><tspan dx="10" fill="#484f58">·</tspan><tspan dx="10" fill="#58a6ff" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="13">dzikrulkahfi.my.id</tspan>
+  </text>
+
+  <!-- Right column: structured dossier ledger -->
+  <text x="804" y="54" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="11" font-weight="600" letter-spacing="1.6">OVERVIEW</text>
+  <line x1="804" y1="66" x2="1152" y2="66" stroke="#30363d" stroke-width="1" />
+
+  <text x="804" y="94" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="12">PUBLIC</text>
+  <text x="896" y="94" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Java · Node.js · React · TS</text>
+  <line x1="804" y1="108" x2="1152" y2="108" stroke="#21262d" stroke-width="1" />
+
+  <text x="804" y="132" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="12">PRIVATE</text>
+  <text x="896" y="132" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">Tauri · Rust · Next.js · Laravel</text>
+  <line x1="804" y1="146" x2="1152" y2="146" stroke="#21262d" stroke-width="1" />
+
+  <text x="804" y="170" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="12">REPOS</text>
+  <text x="896" y="170" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="500">keybindplus · agy-drp · portfolio</text>
+  <line x1="804" y1="184" x2="1152" y2="184" stroke="#21262d" stroke-width="1" />
+
+  <text x="804" y="208" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="12">CURRENT</text>
+  <text x="896" y="208" fill="#9da7b3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Grade 12 SMK · Software Dev</text>
+</svg>

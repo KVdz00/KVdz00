@@ -1,15 +1,15 @@
-<div align="center">
-
-<img src="./assets/profile-header.svg" alt="Muhammad Dzikrul Kahfi profile header" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-header-light.svg" />
+  <img alt="Muhammad Dzikrul Kahfi — Software Developer" src="./assets/profile-header-dark.svg" width="100%" />
+</picture>
 
 <br /><br />
 
-<a href="https://dzikrulkahfi.my.id/"><img src="https://img.shields.io/badge/Portfolio-Live%20Site-2563EB?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/muhammad-dzikrul-kahfi-0ba869386"><img src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
-<a href="mailto:kahfiworks.id@gmail.com"><img src="https://img.shields.io/badge/Email-kahfiworks.id%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.instagram.com/dzikv_/"><img src="https://img.shields.io/badge/Instagram-dzikv__-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
-
-</div>
+<a href="https://dzikrulkahfi.my.id/"><img src="https://img.shields.io/badge/Portfolio-dzikrulkahfi.my.id-0969DA?style=flat-square&labelColor=1F2328" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/muhammad-dzikrul-kahfi-0ba869386"><img src="https://img.shields.io/badge/LinkedIn-Profile-30363D?style=flat-square&labelColor=1F2328&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNWEyIDIgMCAwIDEgMi0yaDE0bS0uNSAxNS41di01LjNhMy4yNiAzLjI2IDAgMCAwLTMuMjYtMy4yNmMtLjg1IDAtMS44NC41Mi0yLjI4IDEuM3YtMS4xMWgtMi43OXY4LjM3aDIuNzl2LTQuOTNjMC0uNzcuNjItMS40IDEuMzktMS40YTEuNCAxLjQgMCAwIDEgMS40IDEuNHY0LjkzaDIuNzVNNi44OCA4LjU2YTEuNjggMS42OCAwIDAgMCAxLjY4LTEuNjhjMC0uOTMtLjc1LTEuNjktMS42OC0xLjY5YTEuNjkgMS42OSAwIDAgMC0xLjY5IDEuNjljMCAuOTMuNzYgMS42OCAxLjY5IDEuNjhtMS4zOSA5Ljk0di04LjM3SDUuNXY4LjM3aDIuNzd6Ii8%2BPC9zdmc%2B" alt="LinkedIn" /></a>
+<a href="mailto:kahfiworks.id@gmail.com"><img src="https://img.shields.io/badge/Email-kahfiworks.id%40gmail.com-30363D?style=flat-square&labelColor=1F2328&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.instagram.com/dzikv_/"><img src="https://img.shields.io/badge/Instagram-dzikv__-30363D?style=flat-square&labelColor=1F2328&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
 <br />
 
